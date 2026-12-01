@@ -1,0 +1,15 @@
+{
+  "name": "SIGET - El Tornillo Maestro",
+  "short_name": "SIGET",
+  "start_url": "/index.php",
+  "display": "standalone",
+  "background_color": "#212529",
+  "theme_color": "#212529",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1541/1541416.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
